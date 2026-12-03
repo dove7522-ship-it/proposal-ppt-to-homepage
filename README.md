@@ -31,8 +31,14 @@ PPT를 넘겨 보는 웹 슬라이드로 바꾸는 스킬은 많습니다. 이 �
 
 ### claude.ai (웹·데스크톱 앱)
 
-1. 이 저장소의 `skills/proposal-ppt-to-homepage` 폴더를 zip으로 압축합니다(zip 안에 `SKILL.md`가 들어 있어야 합니다).
-2. claude.ai **설정 → 기능(Capabilities) → 스킬**에서 업로드합니다.
+1. 이 저장소에서 초록색 **Code → Download ZIP**으로 내려받고 압축을 풉니다.
+2. `skills` 안의 `proposal-ppt-to-homepage` **폴더째** ZIP으로 압축합니다. ZIP을 열었을 때 바로 이 폴더가 나오고, 그 안에 `SKILL.md`가 있어야 합니다. 내려받은 저장소 전체 ZIP을 그대로 올리면 안 됩니다.
+   - 윈도우: 폴더 오른쪽 클릭 → **압축 대상 → ZIP 파일** (또는 **ZIP 파일로 압축**)
+   - 맥: 폴더를 Control+클릭 → **"proposal-ppt-to-homepage" 압축**
+3. claude.ai 왼쪽 메뉴의 **Customize**(`claude.ai/customize`) → **Skills** → **+** → **+ Create skill** → **Upload a skill**에서 만든 ZIP을 올립니다.
+4. 스킬 목록에서 `proposal-ppt-to-homepage`가 **켜짐** 상태인지 확인합니다.
+
+스킬을 쓰려면 코드 실행과 파일 생성 기능이 켜져 있어야 합니다. 회사(Team·Enterprise) 계정은 관리자가 스킬 기능을 켜야 할 수 있습니다. 자세한 내용은 Claude 공식 도움말 [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)를 참고하세요.
 
 ### Claude Code
 
